@@ -51,5 +51,11 @@ Where `asm_crash` is going to be the name of the environment. You can change it 
 
 We are installing all the programs together for convenience. The environment is going to be a little bit bulky (_i.e._ big) which is not the best practice. You can choose to split the programs into different environments, but it would be up to you to activate and deactivate those when needed.
 
+Finally activate the environment:
+
+```
+conda activate asm_crash
+```
+
 Regarding software, you should be good to go.
 
