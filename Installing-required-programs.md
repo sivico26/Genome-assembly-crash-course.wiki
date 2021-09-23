@@ -31,7 +31,7 @@ The programs that we are going to use are the following:
 
 - FastQC
 - Fastp
-- KMC
+- KMC (alternatively, you can use Jellyfish or any kmer counter)
 - GenomeScope2
 - Spades
 - Flye
