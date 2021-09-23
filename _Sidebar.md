@@ -2,8 +2,8 @@
     - [Installing-required-programs](https://github.com/sivico26/Genome-assembly-crash-course/wiki/Installing-required-programs)
     - [Datasets](https://github.com/sivico26/Genome-assembly-crash-course/wiki/Datasets)
 - Workshop:
-    - QC data
-    - Genome profiling
+    - [QC data](https://github.com/sivico26/Genome-assembly-crash-course/wiki/QC-data)
+    - [Genome profiling](https://github.com/sivico26/Genome-assembly-crash-course/wiki/Genome-Profiling)
     - Genome assembly
         - Short-read assembly
         - Long-read assembly
