@@ -1,6 +1,6 @@
 ## Getting a Unix-like terminal (for windows users)
 
-You will need a Unix-like terminal for this tutorial. If you use Windows, fortunately, Microsoft developed [WSL](https://ubuntu.com/wsl) which provides a Linux terminal within Windows 10+. If you do not particularly like Ubuntu, there are other distributions you can choose from in the App Store (_e.g. Debian, Fedora, etc. _). 
+You will need a Unix-like terminal for this tutorial. If you use Windows, fortunately, Microsoft developed [WSL](https://ubuntu.com/wsl) which provides a Linux terminal within Windows 10+. If you do not particularly like Ubuntu, there are other distributions you can choose from in the App Store (_e.g._ Debian, Fedora, etc.). 
 
 If you use MacOSx or Linux, you should be good to go.
 
