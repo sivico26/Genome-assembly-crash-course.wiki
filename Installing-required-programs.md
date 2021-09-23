@@ -31,18 +31,20 @@ The programs that we are going to use are the following:
 
 - FastQC
 - Fastp
+- KMC
+- GenomeScope2
 - Spades
 - Flye
 - Hifiasm
 - Abyss
 - Busco
 - Merqury
-- pbccs
+- CCS
 
 Which can be easily installed with the following command:
 
 ```{bash}
-conda create -n asm_crash -c bioconda fastqc fastp spades flye pbccs hifiasm abyss busco merqury 
+conda create -n asm_crash -c bioconda fastqc fastp kmc spades flye pbccs hifiasm abyss busco merqury genomescope2
 ```
 
 Where `asm_crash` is going to be the name of the environment. You can change it for what you like, but ensure to keep it in mind for the rest of the tutorial.
