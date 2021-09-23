@@ -12,10 +12,10 @@ You can follow the workshop, [setting up]() the programs we are going to use, an
     - [Programs installation]()
     - [Datasets]()
 - Workshop:
-    - QC data
-    - Genome profiling
-    - Genome assembly
-        - Short-read assembly
-        - Long-read assembly
-        - Hybrid assembly
-        - Luxury assembly
+    - [QC data]()
+    - [Genome profiling]()
+    - [Genome assembly]()
+        - [Short-read assembly]()
+        - [Long-read assembly]()
+        - [Hybrid assembly]()
+        - [Luxury assembly]()
