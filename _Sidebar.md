@@ -1,6 +1,6 @@
 - Set up:
-    - [Programs installation]()
-    - [Datasets]()
+    - [Installing-required-programs](https://github.com/sivico26/Genome-assembly-crash-course/wiki/Installing-required-programs)
+    - [Datasets](https://github.com/sivico26/Genome-assembly-crash-course/wiki/Datasets)
 - Workshop:
     - [QC data]()
     - [Genome profiling]()
