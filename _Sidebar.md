@@ -1,0 +1,11 @@
+- Set up:
+    - [Programs installation]()
+    - [Datasets]()
+- Workshop:
+    - [QC data]()
+    - [Genome profiling]()
+    - [Genome assembly]()
+        - [Short-read assembly]()
+        - [Long-read assembly]()
+        - [Hybrid assembly]()
+        - [Luxury assembly]()
