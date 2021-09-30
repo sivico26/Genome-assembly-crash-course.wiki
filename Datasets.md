@@ -43,7 +43,7 @@ wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR156/073/SRR15634573/SRR15634573_1.fas
 
 ## Download Hifi data
 cd ../Hifi
-wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR144/008/SRR14458708/SRR14458708.fastq.gz
+wget ftp://ftp.sra.ebi.ac.uk/vol1/run/SRR144/SRR14458708/m54144_201110_143935.subreads.bam
 ```
 
 ###### _Saccharomyces cerevisiae_:
@@ -64,7 +64,7 @@ cd ../Pacbio
 wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR104/015/SRR10405215/SRR10405215_subreads.fastq.gz
 
 ## Download Hifi data
-cd ../Hifi
+cd ../Hifi ## Broken
 wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR135/047/SRR13577847/SRR13577847_subreads.fastq.gz
 ```
 
