@@ -4,7 +4,7 @@
 - Workshop:
     - [QC data](https://github.com/sivico26/Genome-assembly-crash-course/wiki/QC-data)
     - [Genome profiling](https://github.com/sivico26/Genome-assembly-crash-course/wiki/Genome-Profiling)
-    - Genome assembly
+    - [Genome assembly](https://github.com/sivico26/Genome-assembly-crash-course/wiki/Genome-Assembly)
         - Short-read assembly
         - Long-read assembly
         - Hybrid assembly
