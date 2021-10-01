@@ -44,6 +44,6 @@ genomescope2 -i kmer_k21_raw.hist -k 21 --ploidy 1 -n "M. xanthus" -o complete_p
 ## Make a cutoff at 300x (higher coverage is not taken into account by the model)
 genomescope2 --input kmer_k21_raw.hist -k 21 --ploidy 1 -max_kmercov 300 --name_prefix "M. xanthus" --output partial300_prof
 ```
-|
-Here we use `--ploidy 1` because we know _M. xanthus_ is haploid, but you should adjust this for your organism. Literature usually has already determined it or provides hints. If you do not know the ploidy of your organism and want to determine it, consider using [Smudgeplot](https://github.com/KamilSJaron/smudgeplot) which is another genome profiling tool suited for that purpose. Smudgeplot combines pretty well with GenomeScope2 and they are recommended to be run together, especially for genomes with unknown ploidy. 
+
+Here we use `--ploidy 1` because we know _M. xanthus_ genome is haploid, but you should adjust this for your organism. Literature usually has already determined the ploidy of your organism or at least provides hints. If you do not know the ploidy of your organism and want to determine it, consider using [Smudgeplot](https://github.com/KamilSJaron/smudgeplot) which is another genome profiling tool suited for that purpose. Smudgeplot combines pretty well with GenomeScope2 and they are recommended to be run together, especially for genomes with unknown ploidy. 
 
