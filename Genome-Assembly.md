@@ -18,5 +18,48 @@ After using the Shotgun technique and sequencing our sheared sample, we end up w
 
 Genome assembly is computationally a hard process (literally, it falls into the NP-hard complexity category). We could very well go into the algorithmics of this problem but that is not the focus of this crash course. There is a couple of points I want to highlight though:
 
-- Assemblers, work using kmers ()
+- There are two main algorithms: de Bruijn graph and OLC (Overlap, Layout, Consensus). Most assemblers are built over one of these.
+- One key parameter for assemblers is `k`, which is the Kmer length to use (remember from [genome profiling](https://github.com/sivico26/Genome-assembly-crash-course/wiki/Genome-Profiling)?). There is an intimate relation between `k` and the specificity/coverage the assembler can work with (## expand on this later). 
+
+We are going to focus on the strategies that will allow us to leverage the different technologies characteristics to get a good assembly. But before that, let us examine the problem a little deeper.
+
+### Why is genome assembly hard?
+
+Let us put the problem this way:
+
+> We are trying to reconstruct the genome of an organism with _short_ and _erroneous_ reads that we do not where they came from
+
+Why is that difficult? Well, there are:
+
+- __Biological reasons:__ Genomes are weird (some more than others). High ploidies, heterozygosity, and repeats are some of the obstacles (## Expand on this (?)).
+- __Sequencing reasons:__ Sequencing is not perfect, there are errors and limitations, and sometimes they are not as random as we would like. Also, big genomes require plenty of sequencing → $$$
+- __Computational reasons:__ The bigger the genomes the harder longer it takes to compute a reasonable assembly for them, which hinders optimization. More complex genomes tend to dodge assemblers' heuristics more, which requires optimization. A big and complex genome is sometimes unfeasible to tackle. 
+- __Accuracy reasons:__ It is hard to evaluate the correctness of an assembly given the eternal technical/biological dilemma in bioinformatics (more on that later). 
+
+### What do we need to assemble a genome?
+
+Fortunately for us, there is a recipe to get a good genome assembly. Very broadly speaking, we need: (## expand on this later) 
+
+- Long _enough_ reads to cover and disambiguate repeats.
+- Low _enough_ errors to ease the distinction between technical/biological variation.
+- High _enough_ coverages to cover all the regions of the genome.
+
+What is _enough_ in each case? Well, that is hard to say in itself, it depends a lot on the genome we are dealing with. Plant genomes are infamous for being especially demanding regarding the _enough_. 
+
+The question now is, can we cover this recipe with our technologies? Very broadly:
+
+| Generation | Long reads | Low errors | High coverage | 
+| ---------- | ---------- | ---------- | ------------- |
+|   2nd  |  ×   |  Yes  |   Yes  | 
+|   3rd  | Yes  |   ×   |   Yes  | 
+|   4th  | Yes  |  Yes  |    ?   | 
+
+This basically means that we need to combine technologies or we are going to struggle with one of the elements of the recipe. The closest to cover all the elements of the recipe by itself is the "4th" generation: It is certainly possible to get a high coverage, but it is much more expensive compared to previous generations (That is why the `?`).
+
+### Assembly strategies
+
+Here it is a reference to think about strategies to combine different technologies (supposing you start with both short and long reads). The idea is to arrive at __Good quality contiguous genome__. 
+
+<img src="https://github.com/sivico26/Genome-assembly-crash-course/blob/main/assembly_strategies.png" alt="Estrategies" />
+
 
